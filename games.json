@@ -24,11 +24,11 @@
       "description": "GUT holdable menu - cosmetics, quests, heroes",
       "versions": [
         {
-          "version": "1.0.3",
+          "version": "2.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip",
-          "size": 10183587,
-          "sha256": "0beb9cc655f93e57fcfde84476491d4dc93dd482608585d3b3294f9d02895cde",
+          "size": 34818196,
+          "sha256": "689e61167a8a8a51581d0c72334459307eb4cd2f8e791e27f261e8031805c540",
           "entry": "run.sh"
         }
       ]
@@ -40,11 +40,11 @@
       "description": "GUT holdable menu - spawn fish, trade, speed",
       "versions": [
         {
-          "version": "1.0.3",
+          "version": "2.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip",
-          "size": 10171920,
-          "sha256": "3437b30f439d83f3fc4736ac15519048637df31fa364567affc4e48da760a300",
+          "size": 34806529,
+          "sha256": "5a3245682f86364a72d25b8d67cfb02c213d1d5394b3565ce04001678cbed75d",
           "entry": "run.sh"
         }
       ]
@@ -72,11 +72,11 @@
       "description": "GUT fishing menu - dump tab then bind mods",
       "versions": [
         {
-          "version": "1.0.4",
+          "version": "2.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
-          "size": 10171202,
-          "sha256": "fa68d8c6782619237da7f48bdc8078b893a7498197ca77d6efd2b9e8e9ca6904",
+          "size": 34805808,
+          "sha256": "2559182c6928d89f41e7a98ab4e30e289af7313e5894cd84feee002f971c7c7b",
           "entry": "run.sh"
         }
       ]
@@ -88,11 +88,11 @@
       "description": "GUT menu - cosmetics, staff, level, gamemodes",
       "versions": [
         {
-          "version": "1.0.3",
+          "version": "2.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/bigballers.zip",
-          "size": 10170589,
-          "sha256": "4cb6974ea8ec6a6a6d573ba46e8c966e495a5cbb4128b3cc331b192adcc77a0c",
+          "size": 34805196,
+          "sha256": "5a0942d2c3b9c03ee92efdb4fe828fe0fd0ee537d9a989c33ceb0139e0a988ee",
           "entry": "run.sh"
         }
       ]
