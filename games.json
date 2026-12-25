@@ -56,11 +56,11 @@
       "description": "GUT menu by Luco & Clouded",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "3.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gymclass.zip",
-          "size": 26068051,
-          "sha256": "b77b91cdfa1b50ed2d82401bb46254b2f0dd59f92b93786551f51fd2c9e6b64f",
+          "size": 26024864,
+          "sha256": "6bdc10ccf121bbd3b4bb9bed1cb02fd3a8954f50d3858266a0de92f75c959338",
           "entry": "run.sh"
         }
       ]
