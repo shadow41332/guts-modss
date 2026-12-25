@@ -1,11 +1,69 @@
 {
   "schema": 1,
   "games": [
-    { "id": "gilla", "name": "Gilla (GUT)", "package": "com.playgilla.gilla", "description": "GUT Mod Menu - monster, VIP, owner menu, fly, spawn",
-      "versions": [ { "version": "1.0.0", "date": "2026-12-25", "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip", "size": 35298427, "sha256": "60781bcb4f83b2bed85ff9e6b866bbe8a0f23e7045accba8a1533ed451d7477c", "entry": "run.sh" } ] },
-    { "id": "hxh", "name": "Hero x Hero (GUT)", "package": "com.SoulSync.Hero", "description": "GUT holdable menu - cosmetics, quests, heroes",
-      "versions": [ { "version": "1.0.0", "date": "2026-12-25", "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip", "size": 10198801, "sha256": "9e82a624569135a6c66965d517eaa592788929bd1fc6c7109f9f07c38d54cf3a", "entry": "run.sh" } ] },
-    { "id": "sharkgo", "name": "Shark Go (GUT)", "package": "com.soulsync.oceanranger", "description": "GUT holdable menu - spawn fish, trade, speed",
-      "versions": [ { "version": "1.0.0", "date": "2026-12-25", "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip", "size": 10187101, "sha256": "351429ffc86eb45a58705c2c21405268125d2c09406a893929b7a226c201ded8", "entry": "run.sh" } ] }
+    {
+      "id": "gilla",
+      "name": "Gilla (GUT)",
+      "package": "com.playgilla.gilla",
+      "description": "GUT Mod Menu - monster, VIP, owner menu, fly, spawn",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip",
+          "size": 35298427,
+          "sha256": "60781bcb4f83b2bed85ff9e6b866bbe8a0f23e7045accba8a1533ed451d7477c",
+          "entry": "run.sh"
+        }
+      ]
+    },
+    {
+      "id": "hxh",
+      "name": "Hero x Hero (GUT)",
+      "package": "com.SoulSync.Hero",
+      "description": "GUT holdable menu - cosmetics, quests, heroes",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip",
+          "size": 10198801,
+          "sha256": "9e82a624569135a6c66965d517eaa592788929bd1fc6c7109f9f07c38d54cf3a",
+          "entry": "run.sh"
+        }
+      ]
+    },
+    {
+      "id": "sharkgo",
+      "name": "Shark Go (GUT)",
+      "package": "com.soulsync.oceanranger",
+      "description": "GUT holdable menu - spawn fish, trade, speed",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip",
+          "size": 10187101,
+          "sha256": "351429ffc86eb45a58705c2c21405268125d2c09406a893929b7a226c201ded8",
+          "entry": "run.sh"
+        }
+      ]
+    },
+    {
+      "id": "gymclass",
+      "name": "Gym Class (GUT)",
+      "package": "com.IRLStudios.GymClass",
+      "description": "GUT menu by Luco & Clouded",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gymclass.zip",
+          "size": 25067063,
+          "sha256": "82baffb7e8b9fe8b47beb2ed4c59489af7daea4f8254e7e61361d63f4c406110",
+          "entry": "run.sh"
+        }
+      ]
+    }
   ]
 }
