@@ -64,6 +64,22 @@
           "entry": "run.sh"
         }
       ]
+    },
+    {
+      "id": "reel",
+      "name": "Reel (GUT)",
+      "package": "com.mostsanestudios.reel",
+      "description": "GUT fishing menu - dump tab then bind mods",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
+          "size": 10186366,
+          "sha256": "d03152e0119b00daa91a2a484ff18e3917c100f60b0f80867cd77cf937781c54",
+          "entry": "run.sh"
+        }
+      ]
     }
   ]
 }
