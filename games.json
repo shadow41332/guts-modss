@@ -24,11 +24,11 @@
       "description": "GUT holdable menu - cosmetics, quests, heroes",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip",
-          "size": 10198801,
-          "sha256": "9e82a624569135a6c66965d517eaa592788929bd1fc6c7109f9f07c38d54cf3a",
+          "size": 10198927,
+          "sha256": "0e79f4f8ccb9b8942a19bdf07045fcaa93b8dbbf801458b07af4938bdf735e2c",
           "entry": "run.sh"
         }
       ]
@@ -40,11 +40,11 @@
       "description": "GUT holdable menu - spawn fish, trade, speed",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip",
-          "size": 10187101,
-          "sha256": "351429ffc86eb45a58705c2c21405268125d2c09406a893929b7a226c201ded8",
+          "size": 10187229,
+          "sha256": "f04f3f5ecea9f0f75425e61163c741e970beadc7e0beec9bd6c7bb72f7a144ef",
           "entry": "run.sh"
         }
       ]
@@ -72,11 +72,11 @@
       "description": "GUT fishing menu - dump tab then bind mods",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
-          "size": 10186366,
-          "sha256": "d03152e0119b00daa91a2a484ff18e3917c100f60b0f80867cd77cf937781c54",
+          "size": 10186517,
+          "sha256": "17bf58cc1e2705e0d5509874b973dbd2591eb06607ec288d5bde49413932b015",
           "entry": "run.sh"
         }
       ]
