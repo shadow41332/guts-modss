@@ -8,11 +8,11 @@
       "description": "GUT Mod Menu - monster, VIP, owner menu, fly, spawn",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "2.1.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip",
-          "size": 35101218,
-          "sha256": "f523650720d76d6fbf96c5e93e5c7fb69f0b862b0c90add5030642274477be8b",
+          "size": 35101185,
+          "sha256": "53f75923962c0371e0295f51bd869297fc1847ed2dae88134f157a9cd6b6eaf1",
           "entry": "run.sh"
         }
       ]
@@ -24,11 +24,11 @@
       "description": "GUT holdable menu - cosmetics, quests, heroes",
       "versions": [
         {
-          "version": "3.1.0",
+          "version": "3.2.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip",
-          "size": 10720864,
-          "sha256": "418cc7115b397542150aab72d5b61bdab44b490273071d67d34e47596d925bd6",
+          "size": 10720876,
+          "sha256": "bc9c66cf94e944b784801f5752a40f16167150f421d7255f67b66b4938c306aa",
           "entry": "run.sh"
         }
       ]
@@ -40,11 +40,11 @@
       "description": "GUT holdable menu - spawn fish, trade, speed",
       "versions": [
         {
-          "version": "3.1.0",
+          "version": "3.2.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip",
-          "size": 10709186,
-          "sha256": "7edb0ff91702f94bb6fa6eaa3757bce29d3e1645a03ded9825f353a01f5aa8c7",
+          "size": 10709200,
+          "sha256": "8c5fc6be9ccd3afe8f68df389320e34b9f932877d6f180e3a583008f6dbc8098",
           "entry": "run.sh"
         }
       ]
@@ -56,11 +56,11 @@
       "description": "GUT menu by Luco & Clouded",
       "versions": [
         {
-          "version": "3.0.0",
+          "version": "3.1.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gymclass.zip",
-          "size": 26024864,
-          "sha256": "6bdc10ccf121bbd3b4bb9bed1cb02fd3a8954f50d3858266a0de92f75c959338",
+          "size": 26024880,
+          "sha256": "67a1a2c4325875badee6ad5a81ed440c844878dca3ee39c44df478f9b966f8d5",
           "entry": "run.sh"
         }
       ]
@@ -72,11 +72,11 @@
       "description": "GUT fishing menu - dump tab then bind mods",
       "versions": [
         {
-          "version": "3.1.0",
+          "version": "3.2.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
-          "size": 10708477,
-          "sha256": "7e92346fe70e3c2af13b49ea9bbc23d4ce934bb900ecea02f9be8ff62c1d5274",
+          "size": 10708489,
+          "sha256": "ca181c72e6817ccd16b9938a5d9db7c237ba2cda977a5151093a700b04194a5f",
           "entry": "run.sh"
         }
       ]
@@ -88,11 +88,11 @@
       "description": "GUT menu - cosmetics, staff, level, gamemodes",
       "versions": [
         {
-          "version": "3.1.1",
+          "version": "3.2.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/bigballers.zip",
-          "size": 10708160,
-          "sha256": "d048bb074456f7ec10398d19ed901cbebe2f6d0af867af5786a35fc94cf7af81",
+          "size": 10708269,
+          "sha256": "0a93ef5b98db856e64820ae72ab849eaaf0c39df405dfa04f5d5371bf91cfa5c",
           "entry": "run.sh"
         }
       ]
