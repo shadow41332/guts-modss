@@ -88,11 +88,11 @@
       "description": "GUT menu - cosmetics, staff, level, gamemodes",
       "versions": [
         {
-          "version": "3.0.0",
+          "version": "3.1.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/bigballers.zip",
-          "size": 10707767,
-          "sha256": "4f4564015f91de7d08302c198f296eaa04c35e30a450741f872ec1f3b7abbbf3",
+          "size": 10708159,
+          "sha256": "2df42cb9e7c8c138ac525f3fb3302a28eff517ad64eaee17da90dfbe8c9a602f",
           "entry": "run.sh"
         }
       ]
