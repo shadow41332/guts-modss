@@ -24,11 +24,11 @@
       "description": "GUT holdable menu - cosmetics, quests, heroes",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "3.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/hxh.zip",
-          "size": 34818196,
-          "sha256": "689e61167a8a8a51581d0c72334459307eb4cd2f8e791e27f261e8031805c540",
+          "size": 10720860,
+          "sha256": "b9d85f4a190e11ade3549414f36c2c132ad6ffa4ca6b4869a8456c57466f54fc",
           "entry": "run.sh"
         }
       ]
@@ -40,11 +40,11 @@
       "description": "GUT holdable menu - spawn fish, trade, speed",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "3.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/sharkgo.zip",
-          "size": 34806529,
-          "sha256": "5a3245682f86364a72d25b8d67cfb02c213d1d5394b3565ce04001678cbed75d",
+          "size": 10709191,
+          "sha256": "f6ed17827b7c1001c68879635979ed2ff63dc2872eef7b5274ff9380791f4e2e",
           "entry": "run.sh"
         }
       ]
@@ -56,11 +56,11 @@
       "description": "GUT menu by Luco & Clouded",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "2.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gymclass.zip",
-          "size": 25067063,
-          "sha256": "82baffb7e8b9fe8b47beb2ed4c59489af7daea4f8254e7e61361d63f4c406110",
+          "size": 26068051,
+          "sha256": "b77b91cdfa1b50ed2d82401bb46254b2f0dd59f92b93786551f51fd2c9e6b64f",
           "entry": "run.sh"
         }
       ]
@@ -72,11 +72,11 @@
       "description": "GUT fishing menu - dump tab then bind mods",
       "versions": [
         {
-          "version": "2.0.0",
+          "version": "3.0.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
-          "size": 34805808,
-          "sha256": "2559182c6928d89f41e7a98ab4e30e289af7313e5894cd84feee002f971c7c7b",
+          "size": 10708478,
+          "sha256": "69dce4039fde1ad339490b63142deb73ba76130475bf3f552d95cf68f9c980c3",
           "entry": "run.sh"
         }
       ]
