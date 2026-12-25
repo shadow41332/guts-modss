@@ -72,11 +72,11 @@
       "description": "GUT fishing menu - dump tab then bind mods",
       "versions": [
         {
-          "version": "1.0.2",
+          "version": "1.0.3",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/reel.zip",
           "size": 10171157,
-          "sha256": "2f21e4f8a0eb79ee991ab3095313c7a12e0a85e97d7b35d3b4f3b69833f0c537",
+          "sha256": "67fca06cb4c68d436aeaee23401f8981965b3e63c0fd93cf4c6fb71688dfcb0c",
           "entry": "run.sh"
         }
       ]
@@ -88,11 +88,11 @@
       "description": "GUT menu - cosmetics, staff, level, gamemodes",
       "versions": [
         {
-          "version": "1.0.0",
+          "version": "1.0.1",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/bigballers.zip",
-          "size": 10170481,
-          "sha256": "81ae0344e1d61fb89d70d50f4ddc6a084bd0fdb12424fddbeec50d7a94d8b326",
+          "size": 10170482,
+          "sha256": "93374b68633efd4a4683fe86ae37b5c05f31220f5394d9c02142d0e3c32999b4",
           "entry": "run.sh"
         }
       ]
