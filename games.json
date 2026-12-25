@@ -10,7 +10,7 @@
         {
           "version": "2.0.0",
           "date": "2026-12-25",
-          "zip": "packs/gilla.zip",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip",
           "size": 35101218,
           "sha256": "f523650720d76d6fbf96c5e93e5c7fb69f0b862b0c90add5030642274477be8b",
           "entry": "run.sh"
