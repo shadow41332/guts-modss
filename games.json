@@ -8,11 +8,11 @@
       "description": "GUT Mod Menu - monster, VIP, owner menu, fly, spawn",
       "versions": [
         {
-          "version": "2.1.0",
+          "version": "2.2.0",
           "date": "2026-12-25",
           "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip",
-          "size": 35101185,
-          "sha256": "53f75923962c0371e0295f51bd869297fc1847ed2dae88134f157a9cd6b6eaf1",
+          "size": 35101166,
+          "sha256": "7cf09b4611f5ecf077924a0d6f10dcfaeb79ca5a5eaaa18adae921fde7f270b5",
           "entry": "run.sh"
         }
       ]
