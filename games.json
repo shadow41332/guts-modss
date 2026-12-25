@@ -80,6 +80,22 @@
           "entry": "run.sh"
         }
       ]
+    },
+    {
+      "id": "bigballers",
+      "name": "Big Ballers (GUT)",
+      "package": "com.dogelabs.bigballersbasketball",
+      "description": "GUT menu - cosmetics, staff, level, gamemodes",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "date": "2026-12-25",
+          "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/bigballers.zip",
+          "size": 10170481,
+          "sha256": "81ae0344e1d61fb89d70d50f4ddc6a084bd0fdb12424fddbeec50d7a94d8b326",
+          "entry": "run.sh"
+        }
+      ]
     }
   ]
 }
