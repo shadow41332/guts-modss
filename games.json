@@ -1,0 +1,14 @@
+{
+  "schema": 1,
+  "games": [
+    {
+      "id": "gilla",
+      "name": "Gilla (GUT)",
+      "package": "com.playgilla.gilla",
+      "description": "GUT Mod Menu - monster, VIP, owner menu, fly, spawn",
+      "versions": [
+        { "version": "1.0.0", "date": "2026-12-25", "zip": "https://raw.githubusercontent.com/shadow41332/guts-modss/main/packs/gilla.zip", "size": 35298427, "sha256": "60781bcb4f83b2bed85ff9e6b866bbe8a0f23e7045accba8a1533ed451d7477c", "entry": "run.sh" }
+      ]
+    }
+  ]
+}
